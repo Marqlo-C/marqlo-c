@@ -18,7 +18,7 @@ Right now I audit frontier LLM code and reasoning as an **AI Evaluator & Trainer
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **Mail Pilot** | Privacy-first AI career platform & Chrome companion (MV3). Triages Gmail job alerts via 3-tier inference (2ms deterministic parsers → local Ollama → 6 BYOK cloud providers), tailors ATS-ready résumés, and encrypts tokens with AES-256-GCM. ~150k LOC · 1,234 tests. | Next.js, React 19, TypeScript, PostgreSQL, Prisma, Ollama, Upstash Redis | [Live](https://mailpilot.marqlott.dev) · [Code](https://github.com/Marqlo-C/mailpilot) |
-| **SafeHaven** | Crisis-support PWA disguised inside working Calculator, News, and Weather apps. Features a duress PIN, zero-cache network-only service worker, encrypted GridFS evidence journal, Mapbox shelter search, and a Socket.io crisis gateway. | Next.js, Node.js, Socket.io, MongoDB, Mapbox GL, OpenRouter | [Live](https://safehavenone.onrender.com) · [Code](https://github.com/Marqlo-C/SafeHaven) |
+| **SafeHaven** | Crisis-support PWA disguised inside working Calculator, News, and Weather apps. Features a duress PIN, zero-cache network-only service worker, encrypted GridFS evidence journal, Mapbox shelter search, and a Socket.io crisis gateway. | Next.js, Node.js, Socket.io, MongoDB, Mapbox GL, OpenRouter | [Live](https://safehavenone.onrender.com) · [Code](https://github.com/Marqlo-C/safehaven-crisis-support-app) |
 | **Toes Down** | UC Davis "Heads Up"–style mobile party game with custom touch-gesture controls (swipe up/down to score, sideways to skip), shareable custom decks, offline support, and Android TWA packaging. | Next.js 15, React 19, TypeScript, Tailwind CSS | [Live](https://toesdown.marqlott.dev/) · [Code](https://github.com/Marqlo-C/toes-down-game) |
 | **EcoCAR / MioCar Backend** | EV fleet telematics pipeline for 50+ connected cars (FastAPI + Tampermonkey ingestion), migrated 11 exposed frontend secrets behind JWT-validated services, resolved a 4-month signup outage, and built a LangChain + MongoDB RAG assistant. | FastAPI, Python, Next.js, PostgreSQL, MongoDB, Docker | *(private)* |
 
@@ -26,10 +26,10 @@ Right now I audit frontier LLM code and reasoning as an **AI Evaluator & Trainer
 <summary><strong>More builds</strong> — simulations, hackathons, games & AI agents</summary>
 
 - **[N-Body Lab](https://github.com/Marqlo-C/nbody-lab)** ([Live](https://nbody.marqlott.dev)) — Interactive browser N-body gravity simulation comparing Barnes-Hut vs. exact O(n²) with leapfrog integration.
-- **[Embergency](https://github.com/Marqlo-C/embergency-wildfire-response)** ([Live](https://embergency.marqlott.dev/)) — Live wildfire, smoke, power-grid, hospital routing, and FCC cell-tower readiness app built at HackDavis 2025 for California GovOps. *(React, TypeScript, Tailwind CSS, Leaflet, Vercel)*
+- **[Embergency](https://github.com/Marqlo-C/embergency-wildfire-response-app)** ([Live](https://embergency.marqlott.dev/)) — Live wildfire, smoke, power-grid, hospital routing, and FCC cell-tower readiness app built at HackDavis 2025 for California GovOps. *(React, TypeScript, Tailwind CSS, Leaflet, Vercel)*
 - **[Grocer's Gauntlet](https://github.com/Marqlo-C/Grocers_Gauntlet--Roguelite_Game)** ([Play](https://generss.itch.io/grocers-gauntlet)) — Procedural grocery roguelite in Godot 4 with haggling, persistent inventory, and custom shaders. *(GDScript, Godot)*
 - **[Connect 4 AI](https://github.com/Marqlo-C/connect-4-player-agent)** ([Live](https://connect4.marqlott.dev)) — Adversarial search engine with minimax, alpha-beta pruning, and 4-thread Monte Carlo rollouts. *(Python)*
-- **[Ms. Pac-Man Agent](https://github.com/Marqlo-C/Ms_Pac-Man--Agent)** — Deep Q-Network (DQN) reinforcement learning agents with training plots and archived weights. *(Python, Jupyter)*
+- **[Ms. Pac-Man Agent](https://github.com/Marqlo-C/ms-pacman-agent)** — Double DQN that learned Atari Ms. Pac-Man from raw pixels: a 3,800-point game vs 1,320 for plain DQN. *(Python, PyTorch, Gymnasium)*
 - **[Secret Message Encoder](https://github.com/Marqlo-C/Secret_Message_Encoder)** — Covert timing-channel encoding with probability analysis and buffer-dynamics visualization. *(Python, Jupyter)*
 
 </details>

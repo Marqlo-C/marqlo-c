@@ -30,7 +30,7 @@ Right now I audit frontier LLM code and reasoning as an **AI Evaluator & Trainer
 - **[Grocer's Gauntlet](https://github.com/Marqlo-C/Grocers_Gauntlet--Roguelite_Game)** ([Play](https://generss.itch.io/grocers-gauntlet)) — Procedural grocery roguelite in Godot 4 with haggling, persistent inventory, and custom shaders. *(GDScript, Godot)*
 - **[Connect 4 AI](https://github.com/Marqlo-C/connect-4-player-agent)** ([Live](https://connect4.marqlott.dev)) — Adversarial search engine with minimax, alpha-beta pruning, and 4-thread Monte Carlo rollouts. *(Python)*
 - **[Ms. Pac-Man Agent](https://github.com/Marqlo-C/ms-pacman-agent)** — Double DQN that learned Atari Ms. Pac-Man from raw pixels: a 3,800-point game vs 1,320 for plain DQN. *(Python, PyTorch, Gymnasium)*
-- **[Secret Message Encoder](https://github.com/Marqlo-C/Secret_Message_Encoder)** — Covert timing-channel encoding with probability analysis and buffer-dynamics visualization. *(Python, Jupyter)*
+- **[Secret Message Encoder](https://github.com/Marqlo-C/secret-message-encoder)** — Covert timing-channel encoding with probability analysis and buffer-dynamics visualization. *(Python, Jupyter)*
 
 </details>
 

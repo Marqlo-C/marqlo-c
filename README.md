@@ -78,7 +78,7 @@ Right now I audit frontier LLM code and reasoning as an **AI Evaluator & Trainer
 ## 🎓 Education & Community
 
 - **UC Davis** — B.S. Computer Science *(June 2026 · 3.82 GPA)*
-- **San Joaquin Delta College** — A.S. Computer Science & Physics *(Summa Cum Laude · 4.0 GPA)*
+- **San Joaquin Delta College** — A.S. Computer Science *(Summa Cum Laude · 4.0 GPA)*
 - **Los Angeles City College** — A.S. Physics *(High Honors)*
 
 **Community:** UC Davis AvenueE Program Advisor (mentored 60 first-gen engineering transfer students) · EcoCAR EV Challenge · CAAA Leadership Scholar & SAA · NSBE · Google Developer Student Club (GDSC)
